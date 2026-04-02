@@ -67,16 +67,18 @@ The service was verified locally with:
 - PostgreSQL running in Docker
 - Liquibase migration applied successfully
 
-## Screenshots
+## Screenshot Proof
 
-### Application startup
-![Application startup](docs/screenshots/app-started.png)
+The following screenshots provide proof of successful setup and API behavior:
 
-### Get wallet
-![Get wallet](docs/screenshots/get-wallet.png)
+1. Application started successfully
+![Application startup proof](docs/screenshots/app-started.png)
 
-### Deposit wallet
-![Deposit wallet](docs/screenshots/deposit-wallet.png)
+2. Wallet fetch endpoint works (`GET /api/v1/wallets/{walletId}`)
+![Get wallet proof](docs/screenshots/get-wallet.png)
 
-### Error response
-![Error response](docs/screenshots/error-response.png)
+3. Wallet deposit operation works (`POST /api/v1/wallet`)
+![Deposit wallet proof](docs/screenshots/deposit-wallet.png)
+
+4. Error handling is returned correctly for invalid cases
+![Error response proof](docs/screenshots/error-response.png)
