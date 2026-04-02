@@ -55,3 +55,28 @@ Application and database settings are environment-driven. Useful variables:
 - `DB_POOL_SIZE`
 - `DB_MIN_IDLE`
 - `DB_CONNECTION_TIMEOUT_MS`
+- `DB_VALIDATION_TIMEOUT_MS`
+
+## Test Results
+
+The service was verified locally with:
+- successful application startup on port `8080`
+- successful `GET /api/v1/wallets/{walletId}`
+- successful `POST /api/v1/wallet` for deposit and withdraw
+- proper error responses for invalid requests, wallet not found, and insufficient funds
+- PostgreSQL running in Docker
+- Liquibase migration applied successfully
+
+## Screenshots
+
+### Application startup
+![Application startup](docs/screenshots/app-started.png)
+
+### Get wallet
+![Get wallet](docs/screenshots/get-wallet.png)
+
+### Deposit wallet
+![Deposit wallet](docs/screenshots/deposit-wallet.png)
+
+### Error response
+![Error response](docs/screenshots/error-response.png)
